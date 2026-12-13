@@ -36,7 +36,7 @@ export default function LandingPage() {
       <section className="mx-auto grid min-h-[72vh] w-full max-w-7xl items-center gap-12 px-6 py-16 sm:px-10 md:grid-cols-[1.1fr_0.9fr] md:py-24">
         <div className="max-w-2xl">
           <p className="mb-6 text-xs font-semibold uppercase tracking-[0.22em] text-[#66805a]">
-            A little more considered
+            Ebong Valentine&apos;s collection
           </p>
           <h1 className="text-5xl font-semibold leading-[1.05] tracking-[-0.05em] sm:text-7xl">
             Good things for
@@ -44,8 +44,9 @@ export default function LandingPage() {
             <span className="font-serif font-normal italic">everyday life.</span>
           </h1>
           <p className="mt-7 max-w-lg text-base leading-7 text-[#66685f] sm:text-lg">
-            Discover useful, well-made pieces for your home and the people in it.
-            Find something you&apos;ll love, and make yourself at home.
+            Discover Ebong Valentine&apos;s thoughtfully curated pieces for your
+            home and the people in it. Find something you&apos;ll love, and make
+            yourself at home.
           </p>
           <Link
             href="/home"

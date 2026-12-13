@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "goodgoods — thoughtful finds for everyday life",
+  title: "Ebong Valentine — goodgoods for everyday life",
   description:
-    "Discover useful, well-made home essentials and everyday favorites at goodgoods.",
+    "Discover Ebong Valentine's thoughtfully curated home essentials and everyday favorites.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

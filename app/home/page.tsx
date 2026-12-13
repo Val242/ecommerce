@@ -67,7 +67,7 @@ export default function ShopHomePage() {
       <section className="mx-auto grid max-w-7xl items-center gap-10 px-6 py-14 sm:px-10 sm:py-20 md:grid-cols-[1fr_0.85fr]">
         <div>
           <p className="mb-5 text-xs font-semibold uppercase tracking-[0.22em] text-[#66805a]">
-            The good things edit
+            Ebong Valentine&apos;s collection
           </p>
           <h1 className="max-w-2xl text-5xl font-semibold leading-[1.05] tracking-[-0.05em] sm:text-6xl">
             Make room for
@@ -75,8 +75,9 @@ export default function ShopHomePage() {
             <span className="font-serif font-normal italic">the good stuff.</span>
           </h1>
           <p className="mt-6 max-w-lg text-base leading-7 text-[#66685f]">
-            Thoughtful home essentials, everyday favorites, and little things
-            that make a space feel like yours.
+            Ebong Valentine brings together thoughtful home essentials,
+            everyday favorites, and little things that make a space feel like
+            yours.
           </p>
           <a
             href="#collection"

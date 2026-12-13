@@ -1,69 +1,94 @@
-import Image from "next/image";
+import Link from "next/link";
 
-export default function Home() {
+const highlights = [
+  {
+    number: "01",
+    title: "Thoughtful finds",
+    description: "Everyday pieces chosen for quality, comfort, and lasting style.",
+  },
+  {
+    number: "02",
+    title: "Easy shopping",
+    description: "A considered collection that makes finding your next favorite simple.",
+  },
+  {
+    number: "03",
+    title: "Made for living",
+    description: "Useful, well-made essentials for the moments that matter.",
+  },
+];
+
+export default function LandingPage() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="min-h-screen bg-[#f7f5ef] text-[#20231f]">
+      <header className="mx-auto flex w-full max-w-7xl items-center justify-between px-6 py-6 sm:px-10">
+        <Link href="/" className="text-xl font-semibold tracking-tight">
+          goodgoods<span className="text-[#66805a]">.</span>
+        </Link>
+        <Link
+          href="/home"
+          className="rounded-full border border-[#d9d8d0] px-5 py-2.5 text-sm font-medium transition hover:border-[#20231f] hover:bg-white"
+        >
+          Visit the shop
+        </Link>
+      </header>
+
+      <section className="mx-auto grid min-h-[72vh] w-full max-w-7xl items-center gap-12 px-6 py-16 sm:px-10 md:grid-cols-[1.1fr_0.9fr] md:py-24">
+        <div className="max-w-2xl">
+          <p className="mb-6 text-xs font-semibold uppercase tracking-[0.22em] text-[#66805a]">
+            A little more considered
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+          <h1 className="text-5xl font-semibold leading-[1.05] tracking-[-0.05em] sm:text-7xl">
+            Good things for
+            <br />
+            <span className="font-serif font-normal italic">everyday life.</span>
+          </h1>
+          <p className="mt-7 max-w-lg text-base leading-7 text-[#66685f] sm:text-lg">
+            Discover useful, well-made pieces for your home and the people in it.
+            Find something you&apos;ll love, and make yourself at home.
+          </p>
+          <Link
+            href="/home"
+            className="mt-9 inline-flex items-center gap-3 rounded-full bg-[#20231f] px-6 py-3.5 text-sm font-medium text-white transition hover:bg-[#394335]"
           >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            Explore the collection
+            <span aria-hidden="true">→</span>
+          </Link>
         </div>
-      </main>
-    </div>
+
+        <div className="relative flex min-h-72 items-center justify-center overflow-hidden rounded-[2rem] bg-[#e6e8dc] p-8 sm:min-h-[25rem]">
+          <div
+            aria-hidden="true"
+            className="absolute -right-10 -top-14 h-56 w-56 rounded-full bg-[#d2dac7]"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute -bottom-16 -left-8 h-64 w-64 rounded-full bg-[#c4cdb9]"
+          />
+          <div className="relative flex h-48 w-48 rotate-[-6deg] flex-col items-center justify-center rounded-[2.5rem] bg-[#f7f5ef] shadow-[0_24px_60px_rgba(47,55,42,0.12)] sm:h-60 sm:w-60">
+            <span className="text-6xl" aria-hidden="true">
+              ✳
+            </span>
+            <span className="mt-3 text-xs font-semibold uppercase tracking-[0.2em] text-[#66805a]">
+              Live simply
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-7xl px-6 pb-20 sm:px-10">
+        <div className="grid gap-8 border-t border-[#deddd5] pt-8 md:grid-cols-3 md:gap-10">
+          {highlights.map((highlight) => (
+            <article key={highlight.number}>
+              <p className="text-xs font-medium text-[#89907e]">{highlight.number}</p>
+              <h2 className="mt-3 text-lg font-semibold">{highlight.title}</h2>
+              <p className="mt-2 max-w-sm text-sm leading-6 text-[#66685f]">
+                {highlight.description}
+              </p>
+            </article>
+          ))}
+        </div>
+      </section>
+    </main>
   );
 }
